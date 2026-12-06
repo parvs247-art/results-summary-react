@@ -1,0 +1,141 @@
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: hsl(221, 100%, 96%);
+  color: hsl(224, 30%, 27%);
+}
+
+/* Main card */
+.result-card {
+  display: flex;
+  flex-direction: row;
+  width: 80%;
+  max-width: 800px;
+  margin: 4rem auto;
+  background: white;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Result panel */
+.result-panel {
+  flex: 1;
+  background: linear-gradient(
+    hsl(252, 100%, 67%),
+    hsl(241, 81%, 54%)
+  );
+  color: white;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border-radius: 2rem;
+}
+
+.result-panel h1 {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.result-panel h2:first-of-type {
+  font-size: 4rem;
+  margin: 1rem 0;
+}
+
+.result-panel p {
+  line-height: 1.6;
+}
+
+/* Summary panel */
+.summary-panel {
+  flex: 1;
+  background: white;
+  padding: 2.5rem 2rem;
+}
+
+.summary-panel h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.summary-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Score list items */
+.summary-panel li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: hsl(221, 100%, 96%);
+  padding: 1rem;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.summary-panel label {
+  font-weight: 600;
+}
+
+/* Editable score input */
+.summary-panel input {
+  width: 75px;
+  padding: 0.5rem;
+  border: 1px solid hsl(224, 30%, 70%);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  outline: none;
+}
+
+.summary-panel input:focus {
+  border-color: hsl(241, 81%, 54%);
+  box-shadow: 0 0 0 2px hsla(241, 81%, 54%, 0.15);
+}
+
+/* Button */
+.summary-panel button {
+  width: 100%;
+  padding: 1rem;
+  margin-top: 1rem;
+  background: hsl(224, 30%, 27%);
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.summary-panel button:hover {
+  background: hsl(241, 81%, 54%);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .result-card {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .result-panel {
+    border-radius: 0 0 2rem 2rem;
+  }
+
+  .summary-panel {
+    padding: 2rem;
+  }
+}
