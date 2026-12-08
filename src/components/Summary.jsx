@@ -10,11 +10,20 @@ function Summary(props) {
       <ul>
         {props.results.map((result) => (
           <li key={result.category}>
+            <label>
             {result.category}: {result.score}
+            </label>
+            <input
+              type="number"
+              min="0"
+              max="100"
+              value={result.score}
+              onChange={(e) => props.onScoreChange(result.category, e.target.value)}
+            />  
           </li>
         ))}
       </ul>
-      <button>Continue</button>
+      <button onClick={props.onReset}>Reset</button>
     </section>
     );
 }
