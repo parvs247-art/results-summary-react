@@ -1,16 +1,96 @@
-# React + Vite
+# Results Summary Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and interactive Results Summary Dashboard built with React. This project allows users to view individual category scores, update them dynamically, and see their average score change instantly.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display scores across different categories.
+- Calculate the average score automatically.
+- Edit individual scores.
+- Update the average instantly when scores change.
+- Reset scores to their original values.
+- Responsive layout for different screen sizes.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- JSON
 
-## Expanding the Oxlint configuration
+## React Concepts Practised
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Through this project, I practised:
+
+- **Components:** Dividing the application into reusable components.
+- **Props:** Passing data and functions between components.
+- **useState:** Managing scores and updating the UI.
+- **map():** Rendering score categories dynamically.
+- **reduce():** Calculating the average score.
+- **Event Handling:** Handling user input and button clicks.
+- **Spread Operator:** Updating objects without directly mutating state.
+- **Controlled Components:** Managing input values through React state.
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Result.jsx
+│   └── Summary.jsx
+├── App.jsx
+├── App.css
+├── data.json
+└── main.jsx
+```
+## 🔗 Live Demo
+
+[View Live Project](https://results-summary-react-neon.vercel.app/)
+
+
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git https://github.com/parvs247-art/results-summary-react
+```
+
+Navigate to the project directory:
+
+```bash
+cd results-summary-react
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## What I Learned
+
+This project helped me understand how React manages data and updates the user interface.
+
+I initially struggled with nested arrow functions, state updates, and passing callback functions through props. By breaking the logic into smaller steps and practising JavaScript fundamentals, I became more confident.
+
+## Future Improvements
+
+- Add better input validation.
+- Improve accessibility.
+- Add more score categories.
+- Improve the overall user experience.
+
+---
+
+**Built as part of my journey learning React and frontend development.** 🚀
